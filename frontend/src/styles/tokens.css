@@ -1,0 +1,44 @@
+/* Design tokens: mengikuti Figma "Foundations & Components". */
+:root {
+  /* brand */
+  --primary: #1d6b35;        /* brand/primary: tombol utama, judul */
+  --primary-dark: #14502a;   /* brand/primary-dark: panel gelap */
+  --deep: #25803f;           /* brand/deep: latar hero & section hijau */
+  --soft: #e2f5dc;           /* brand/soft: latar info & badge */
+  --mangga: #ffb320;         /* accent/mangga */
+  --jeruk: #ff8a1f;          /* accent/jeruk */
+  --karamel: #b35a00;        /* accent/karamel: harga di latar krem */
+  --wa: #167d45;             /* whatsapp */
+  /* netral */
+  --page: #ffffff;           /* bg/page (landing) */
+  --cream: #fff8e7;          /* Krim Segar: kartu formulir */
+  --bg-soft: #ffedb8;        /* bg/soft */
+  --milk: #fffdf7;           /* bg/white: kartu di latar hijau */
+  --surface: #f4f8f1;        /* bg/surface */
+  --ink: #1b2a1e;            /* text/ink */
+  --muted: #596657;          /* text/muted */
+  --line: #f0e0b8;           /* border/default */
+  /* buah */
+  --f-mangga: #ffb320; --f-alpukat: #9ccb3b; --f-jambu: #f88071; --f-naga: #e3256b; --f-melon: #b5e06a;
+  /* status */
+  --ok: #2fa84f; --ok-soft: #e3f7e8; --ok-text: #1b6b34;
+  --warn: #ffc21a; --warn-soft: #fff6d1;
+  --danger: #c62828; --danger-soft: #fdecec;
+  --info-soft: #e6f0ff; --info-text: #1d4ed8;
+  --ai-grad: linear-gradient(90deg, #ffb221, #9ccc3b);
+
+  /* alias lama (dipakai halaman admin) */
+  --green-900: var(--primary-dark);
+  --green-700: var(--primary);
+  --green-600: var(--deep);
+  --green-100: var(--soft);
+  --orange: var(--mangga);
+  --orange-600: var(--karamel);
+  --cream-2: #fdf1d2;
+  --warn-bg: var(--warn-soft);
+  --radius: 20px;
+  --shadow: 0 6px 22px rgba(27, 42, 30, .08);
+  --font-display: 'Lilita One', 'Trebuchet MS', sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
