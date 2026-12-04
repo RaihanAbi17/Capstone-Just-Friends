@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="122" height="38" viewBox="0 0 122 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Fruit Dots" clip-path="url(#clip0_0_22)">
+<circle id="Dot" cx="19" cy="19" r="17.5" fill="#FFB320" stroke-width="3" stroke="white"/>
+<circle id="Dot_2" cx="47" cy="19" r="17.5" fill="#9CCB3B" stroke-width="3" stroke="white"/>
+<circle id="Dot_3" cx="75" cy="19" r="17.5" fill="#F88071" stroke-width="3" stroke="white"/>
+<circle id="Dot_4" cx="103" cy="19" r="17.5" fill="#E3256B" stroke-width="3" stroke="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_22">
+<rect width="122" height="38" fill="white"/>
+</clipPath>
+</defs>
+</svg>
