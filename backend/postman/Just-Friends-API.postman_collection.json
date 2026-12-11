@@ -1,0 +1,197 @@
+{
+  "info": {
+    "name": "Just Friends API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000"
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "publicToken",
+      "value": ""
+    },
+    {
+      "key": "orderId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/health"
+      }
+    },
+    {
+      "name": "Products",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/products"
+      }
+    },
+    {
+      "name": "Settings",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/settings"
+      }
+    },
+    {
+      "name": "Booth",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/booth"
+      }
+    },
+    {
+      "name": "Admin Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\":\"admin\",\"password\":\"change_this_admin_password\"}"
+        },
+        "url": "{{baseUrl}}/api/admin/login"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "if(pm.response.code===200){pm.collectionVariables.set('token',pm.response.json().data.token);}"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Create Order",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Nadia\",\"phone\":\"081234567890\",\"date\":\"2026-12-10\",\"purpose\":\"Arisan\",\"address\":\"Jl. Melati No. 5 Jakarta\",\"addressNote\":\"Pagar hijau\",\"mapUrl\":null,\"note\":\"\",\"items\":{\"mangga\":2,\"jambu\":1}}"
+        },
+        "url": "{{baseUrl}}/api/orders"
+      }
+    },
+    {
+      "name": "Admin Orders",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/admin/orders"
+      }
+    },
+    {
+      "name": "Potential Duplicates",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/admin/orders/duplicates"
+      }
+    },
+    {
+      "name": "Admin Summary",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/admin/summary"
+      }
+    },
+    {
+      "name": "Monthly Report",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/admin/reports/monthly?year=2026"
+      }
+    },
+    {
+      "name": "AI - Rekomendasi Varian Jus",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/ai/recommend",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"tastes\": [\"Manis\", \"Segar\"], \"query\": \"\"}"
+        }
+      }
+    },
+    {
+      "name": "AI - Rekomendasi Bulk Order",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/ai/bulk-recommend",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"guests\": 100, \"budget\": 1000000, \"tastes\": [\"Manis\", \"Segar\"], \"note\": \"Tidak terlalu manis\"}"
+        }
+      }
+    },
+    {
+      "name": "Admin - Deteksi Pesanan Ganda",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/admin/orders/duplicates"
+      }
+    }
+  ]
+}

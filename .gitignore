@@ -1,0 +1,16 @@
+# secrets
+backend/.env
+frontend/.env
+.env
+# dependencies/build
+**/node_modules/
+frontend/dist/
+**/.DS_Store
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
