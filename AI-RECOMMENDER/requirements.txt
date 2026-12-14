@@ -1,7 +1,0 @@
-fastapi>=0.110
-uvicorn[standard]>=0.29
-pydantic>=2.5
-google-genai          # opsional: hanya jika penjelasan LLM diaktifkan
-# untuk pengujian:
-httpx
-pytest
