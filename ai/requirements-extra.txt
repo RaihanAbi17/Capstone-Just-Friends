@@ -1,0 +1,5 @@
+# Opsional
+google-genai>=1.0     # lapisan LLM Gemini (butuh GEMINI_API_KEY)
+scikit-learn>=1.4     # hanya untuk evaluate_checker.py (pembanding Isolation Forest)
+pandas>=2.0           # hanya untuk eksplorasi tabel
+python-dotenv>=1.0    # baca file .env otomatis (api.py)

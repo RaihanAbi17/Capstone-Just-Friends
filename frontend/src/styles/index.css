@@ -1,4 +1,0 @@
-/* Gaya global yang dipakai user & admin. Gaya khusus ada di user/styles dan admin/styles. */
-@import './tokens.css';
-@import './base.css';
-@import './components.css';
