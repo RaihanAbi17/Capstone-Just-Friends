@@ -1,2 +1,0 @@
-# Opsional: hanya untuk evaluate_checker.py (pembanding Isolation Forest)
-scikit-learn>=1.4
