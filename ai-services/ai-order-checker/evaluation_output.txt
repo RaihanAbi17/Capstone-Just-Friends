@@ -1,0 +1,45 @@
+=== PESANAN GANDA (rata-rata 5 seed, ambang 0.70) ===
+Metode                                 Precision    Recall      F1
+Aturan persis (baseline website)           0.783     0.574   0.661  (sd F1 0.044)
+Skor kemiripan (usulan)                    0.847     0.874   0.860  (sd F1 0.015)
+
+Recall per jenis ganda (gabungan semua seed):
+Jenis               Usulan  Baseline     n
+combo                 0.88      0.24    25
+diff_phone            0.00      0.00    20
+exact                 1.00      1.00    40
+name_typo             1.00      1.00    30
+phone_format          1.00      1.00    25
+phone_typo            1.00      0.00    20
+qty_edit              0.97      0.27    30
+False positive per jenis kasus sulit (usulan):
+  casual_to_bulk_mixed               0 dari   30 salah ditandai
+  casual_to_bulk_single              0 dari   20 salah ditandai
+  legit_repeat_same_items           30 dari   30 salah ditandai
+  normal_lainnya                     0 dari  366 salah ditandai
+  repeat_next_po                     0 dari  620 salah ditandai
+  same_customer_different_items      0 dari   40 salah ditandai
+  same_items_diff_person             0 dari   50 salah ditandai
+  similar_name_diff_phone            0 dari   30 salah ditandai
+Tuning ambang skor (rata-rata 5 seed):
+Ambang    Precision   Recall      F1
+0.55          0.765    0.958   0.850
+0.65          0.850    0.895   0.872
+0.70          0.847    0.874   0.860
+0.75          0.831    0.779   0.804
+0.80          0.806    0.663   0.727
+0.85          0.790    0.600   0.681
+0.90          0.796    0.458   0.580
+0.95          0.938    0.316   0.471
+=== JUMLAH TIDAK WAJAR (rata-rata 5 seed) ===
+Metode                                          Precision   Recall      F1
+Batas global > 60 botol (baseline)                  1.000    0.625   0.769
+Aturan + riwayat pelanggan (usulan)                 0.800    1.000   0.889
+Isolation Forest + rasio riwayat (eksperimen)       0.555    0.388   0.456
+Recall per jenis tidak wajar (usulan):
+  bulk_spike      1.00  (n=10)
+  empty           1.00  (n=15)
+  huge_new        1.00  (n=25)
+  zero_typo       1.00  (n=30)
+False positive 'tidak wajar' (usulan): {'casual_to_bulk_single': 20}
+Catatan: hasil pada data sintetis, bukan jaminan akurasi di data nyata. Validasi akhir butuh sampel pesanan nyata (anonim) yang dilabeli manual.

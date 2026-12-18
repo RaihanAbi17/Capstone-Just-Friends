@@ -1,0 +1,19 @@
+{
+  "_catatan": "Harga dan deskripsi rasa dari Sandy Abdillah (PIC). porsi_penjualan dihitung dari total botol PO2-PO7 + CFD untuk 4 varian lama; melon, PM, ACM null (baru / hanya di sebagian PO) sehingga diberi nilai netral. kanal: po = pre-order website, cfd = stan CFD. aktif: ubah ke false jika varian tidak dijual. PM dan ACM selalu ada selama ada PO (konfirmasi UMKM). Mix bukan menu paten (custom request).",
+  "variants": [
+    {"id": "mangga",    "nama": "Jus Mangga",         "harga": 11000, "best_seller": true,  "baru": false, "porsi_penjualan": 0.366, "kanal": ["po", "cfd"], "aktif": true,
+     "tag_rasa": ["manis", "tropis", "segar"]},
+    {"id": "alpukat",   "nama": "Jus Alpukat",        "harga": 13000, "best_seller": true,  "baru": false, "porsi_penjualan": 0.271, "kanal": ["po", "cfd"], "aktif": true,
+     "tag_rasa": ["creamy", "kental", "lembut", "berserat"]},
+    {"id": "jambu",     "nama": "Jus Jambu",          "harga": 11000, "best_seller": false, "baru": false, "porsi_penjualan": 0.199, "kanal": ["po", "cfd"], "aktif": true,
+     "tag_rasa": ["juicy", "tropis", "manis", "asam_ringan", "segar", "kental"]},
+    {"id": "buah_naga", "nama": "Jus Buah Naga",      "harga": 11000, "best_seller": false, "baru": false, "porsi_penjualan": 0.164, "kanal": ["po", "cfd"], "aktif": true,
+     "tag_rasa": ["hidrasi", "segar"]},
+    {"id": "melon",     "nama": "Jus Melon",          "harga": 11000, "best_seller": false, "baru": true,  "porsi_penjualan": null,  "kanal": ["po", "cfd"], "aktif": true,
+     "tag_rasa": ["manis", "juicy", "segar"]},
+    {"id": "pink_mango", "nama": "Pinky Mango",        "harga": 15000, "best_seller": false, "baru": false, "porsi_penjualan": null,  "kanal": ["po"], "aktif": true,
+     "tag_rasa": ["manis", "segar", "susu", "strawberry"]},
+    {"id": "avocado_choco_melt", "nama": "Avocado Choco Melt", "harga": 15000, "best_seller": false, "baru": false, "porsi_penjualan": null, "kanal": ["po"], "aktif": true,
+     "tag_rasa": ["coklat", "manis", "creamy", "segar"]}
+  ]
+}
