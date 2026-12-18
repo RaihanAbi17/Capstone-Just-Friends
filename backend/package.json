@@ -1,0 +1,27 @@
+{
+  "name": "just-friends-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API backend for Just Friends UMKM Capstone",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:init": "psql \"$DATABASE_URL\" -v ON_ERROR_STOP=1 -f ../database/schema.sql -f ../database/seed.sql",
+    "admin:create": "node src/createAdmin.js",
+    "lint:check": "node --check src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1"
+  }
+}
